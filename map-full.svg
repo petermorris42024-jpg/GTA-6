@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768" viewBox="0 0 1024 768">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#799080" stroke-opacity=".23" stroke-width="1"/>
+    </pattern>
+    <pattern id="marsh" width="26" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0 8Q7 2 13 8T26 8M0 17Q7 11 13 17T26 17" fill="none" stroke="#6b9b84" stroke-opacity=".55" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="1024" height="768" fill="#10272d"/>
+  <path d="M86 0H935L1006 84 974 156 1018 224 973 303 1008 380 955 448 980 523 920 592 889 768H102L69 693 116 619 71 546 111 466 67 387 110 309 72 229 111 149 79 75Z" fill="#283329" stroke="#648173" stroke-width="4"/>
+  <path d="M120 32H971V356L899 359 847 332 784 362 721 331 655 369 583 336 514 372 445 342 373 375 305 347 234 380 118 347Z" fill="url(#grid)"/>
+  <path d="M189 94 838 94M153 122 888 122M153 150 870 150M133 178 854 178M144 206 916 206M160 234 888 234M157 262 900 262M142 290 872 290" fill="none" stroke="#697c6e" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M212 53 212 330M244 50 244 351M276 50 276 345M308 55 308 350M340 49 340 353M372 54 372 342M404 51 404 355M436 54 436 350M468 52 468 351M500 54 500 355M532 52 532 353M564 54 564 351M596 52 596 354M628 55 628 352M660 50 660 351M692 55 692 347M724 53 724 352M756 52 756 346M788 57 788 344M820 51 820 341M852 57 852 338" fill="none" stroke="#627465" stroke-opacity=".46" stroke-width="2"/>
+  <path d="M192 390Q254 351 312 382T425 381Q476 362 525 404L506 439Q461 418 416 441T320 428Q254 414 211 451Z" fill="#18444a" stroke="#6e9887" stroke-width="3"/>
+  <path d="M156 474Q224 437 286 468T399 467Q455 446 508 489L495 530Q449 515 402 538T303 523Q232 507 168 543Z" fill="#1a4143" stroke="#648a76" stroke-width="2.5"/>
+  <path d="M171 563Q249 526 310 558T434 568Q493 541 566 580L538 716H152Z" fill="url(#marsh)" opacity=".95"/>
+  <path d="M133 137C265 184 338 112 450 175S677 223 858 138M126 265C250 225 321 299 421 263S624 234 909 297M145 380C256 343 323 414 414 384S599 376 879 429M205 518C322 477 384 563 485 516S641 480 822 552" fill="none" stroke="#b09b68" stroke-width="8" opacity=".8"/>
+  <path d="M185 44C236 180 190 259 262 351S314 477 271 647M436 29C402 151 474 226 433 315S485 453 452 680M652 27C600 154 683 232 633 331S684 467 628 697M842 77C765 177 831 268 763 363S802 493 744 655" fill="none" stroke="#9a936d" stroke-width="4" opacity=".65"/>
+  <path d="M361 317Q408 281 455 307T527 328Q493 355 451 346T385 354Z" fill="#20555a" stroke="#8aab8f" stroke-width="3"/>
+  <path d="M506 339Q541 324 564 352L555 379Q527 388 508 366Z" fill="#20555a" stroke="#8aab8f" stroke-width="2"/>
+  <path d="M330 392Q373 367 412 393T468 410M287 458Q347 427 394 458M454 474Q498 440 544 468M552 422Q612 391 661 426M596 525Q667 480 726 525" fill="none" stroke="#6a806e" stroke-width="2" opacity=".78"/>
+  <path d="M178 563Q242 525 302 561T425 569Q497 546 565 580" fill="none" stroke="#b6a36e" stroke-width="4" opacity=".75"/>
+  <text x="702" y="106" fill="#d6cba8" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="5">VICE CITY</text>
+  <text x="235" y="249" fill="#d6cba8" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="4">HAMLET</text>
+  <text x="368" y="300" fill="#a8d0c4" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">COTTONMOUTH LAKE</text>
+  <text x="281" y="478" fill="#d6cba8" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="4">PELICAN VALLEY</text>
+  <text x="556" y="614" fill="#b9c9a2" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">SOUTHERN SWAMPLANDS</text>
+  <text x="55" y="730" fill="#b1bdb0" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="3">GAMINGVAULT · ILLUSTRATIVE FIELD MAP</text>
+</svg>

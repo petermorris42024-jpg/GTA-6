@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101116" />
+    <meta
+      name="description"
+      content="The latest gaming news, reviews, features, and guides. Stay in the game with GamingVault."
+    />
+    <title>GamingVault.uk — Games, news, reviews &amp; more</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="topline">
+      <div class="topline-inner">
+        <span class="live-dot"></span>
+        <span>YOUR DAILY CHECKPOINT</span>
+        <span class="topline-divider">/</span>
+        <span class="topline-message">The stories that matter, before your next match.</span>
+        <a class="topline-link" href="#newsletter">Get the newsletter <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <header class="site-header vault-nav">
+      <div class="header-inner">
+        <button class="icon-button menu-toggle vault-drawer-toggle" id="vault-drawer-toggle" type="button" aria-label="Open GamingVault menu" aria-expanded="false" aria-controls="vault-drawer">☰</button>
+        <a class="wordmark" href="index.html" aria-label="GamingVault home">
+          <span class="wordmark-icon" aria-hidden="true">G<span>V</span></span>
+          <span class="wordmark-name">GAMING<span>VAULT.COM</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a class="nav-link active" href="index.html">Home</a>
+          <a class="nav-link" href="news.html">News</a>
+          <a class="nav-link" href="gta6.html">GTA 6</a>
+          <a class="nav-link" href="gta-online.html">GTA Online</a>
+          <a class="nav-link" href="map.html">Interactive Maps</a>
+          <a class="nav-link" href="guides.html">Guides</a>
+          <a class="nav-link" href="red-dead.html">Red Dead</a>
+          <div class="nav-more">
+            <button class="nav-link nav-more-toggle" type="button" aria-expanded="false">More Games ▾</button>
+            <div class="nav-more-menu">
+              <a href="maps.html">Upcoming Titles</a>
+              <a href="maps.html">Call of Duty</a>
+              <a href="maps.html">Starfield</a>
+              <a href="maps.html">F1</a>
+            </div>
+          </div>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-button search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="vault-search-overlay">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          </button>
+          <button class="vault-user-button" type="button" aria-label="Open vault account">GV</button>
+        </div>
+      </div>
+      <div class="search-panel" id="vault-search-overlay" hidden>
+        <label for="site-search">Search GamingVault</label>
+        <div class="search-field">
+          <input id="site-search" type="search" placeholder="Search games, news, guides..." autocomplete="off" />
+          <span aria-hidden="true">↵</span>
+        </div>
+      </div>
+    </header>
+
+    <aside class="vault-drawer" id="vault-drawer" aria-label="GamingVault navigation" aria-hidden="true">
+      <div class="vault-drawer-head"><strong>GamingVault</strong><button type="button" id="vault-drawer-close" aria-label="Close menu">×</button></div>
+      <nav>
+        <a href="index.html">Home</a><a href="news.html">News</a><a href="gta6.html">GTA 6</a><a href="gta-online.html">GTA Online</a>
+        <a href="maps.html">Interactive Maps</a><a href="guides.html">Guides</a><a href="red-dead.html">Red Dead</a>
+        <span>MORE GAMES</span><a href="maps.html">Upcoming Titles</a><a href="maps.html">Call of Duty</a><a href="maps.html">Starfield</a><a href="maps.html">F1</a>
+      </nav>
+    </aside>
+    <div class="vault-drawer-backdrop" id="vault-drawer-backdrop" hidden></div>
+
+    <section class="wiki-nav-shell" aria-label="Grand Theft Auto VI guide navigation">
+      <div class="wiki-gamebar">
+        <div class="wiki-gamebar-inner page-width">
+          <a class="wiki-game-id" href="gta6.html" aria-label="Grand Theft Auto VI guide home">
+            <span class="wiki-game-thumb" aria-hidden="true"><span>VI</span></span>
+            <span class="wiki-game-titles">
+              <span class="wiki-game-eyebrow">THE GAMINGVAULT GAME GUIDE</span>
+              <span class="wiki-game-title">Grand Theft Auto VI <span>Wiki Guide</span></span>
+            </span>
+          </a>
+          <div class="wiki-game-actions">
+            <button class="wiki-follow-button" type="button" aria-pressed="false">
+              <span class="follow-plus" aria-hidden="true">+</span><span class="follow-label">Follow Game</span>
+            </button>
+            <button class="wiki-drawer-toggle" type="button" aria-expanded="false" aria-controls="wiki-mobile-drawer" aria-label="Open GTA VI guide menu">
+              <span></span><span></span><span class="sr-only">Open GTA VI guide menu</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <nav class="wiki-nav" aria-label="GTA VI guide sections">
+        <div class="wiki-nav-inner page-width">
+          <div class="wiki-nav-list">
+            <div class="wiki-nav-item">
+              <button class="wiki-nav-trigger" type="button" aria-expanded="false" aria-controls="mega-walkthrough">Walkthrough <span class="wiki-chevron" aria-hidden="true">⌄</span></button>
+              <div class="wiki-mega-menu" id="mega-walkthrough">
+                <div class="wiki-mega-inner">
+                  <div class="wiki-mega-intro"><span>01 / PLAY THROUGH</span><h2>Walkthrough</h2><p>Take on the story, find every side quest, and make the most of your time in Leonida.</p></div>
+                  <div class="wiki-mega-links"><a href="#">Main Story Missions <span>↗</span></a><a href="#">Side Missions &amp; Strangers <span>↗</span></a><a href="#">100% Completion Checklist <span>↗</span></a><a href="#">Endings Guide <span>↗</span></a></div>
+                </div>
+              </div>
+            </div>
+            <div class="wiki-nav-item">
+              <button class="wiki-nav-trigger" type="button" aria-expanded="false" aria-controls="mega-map">Interactive Map <span class="wiki-chevron" aria-hidden="true">⌄</span></button>
+              <div class="wiki-mega-menu" id="mega-map">
+                <div class="wiki-mega-inner">
+                  <div class="wiki-mega-intro"><span>02 / FIND YOUR WAY</span><h2>Interactive Map</h2><p>Explore the city, coastline, and everything waiting to be discovered.</p></div>
+                  <div class="wiki-mega-links"><a href="map.html">Leonida Full Map <span>↗</span></a><a href="map.html">Vice City <span>↗</span></a><a href="map.html">Safehouses <span>↗</span></a><a href="map.html">Collectibles &amp; Hidden Packages <span>↗</span></a><a href="map.html">Weapons &amp; Gear <span>↗</span></a></div>
+                </div>
+              </div>
+            </div>
+            <div class="wiki-nav-item">
+              <button class="wiki-nav-trigger" type="button" aria-expanded="false" aria-controls="mega-characters">Characters <span class="wiki-chevron" aria-hidden="true">⌄</span></button>
+              <div class="wiki-mega-menu" id="mega-characters">
+                <div class="wiki-mega-inner">
+                  <div class="wiki-mega-intro"><span>03 / MEET THE LOCALS</span><h2>Characters</h2><p>Get to know the people, crews, and characters who shape the story.</p></div>
+                  <div class="wiki-mega-links"><a href="#">Lucia Caminos <span>↗</span></a><a href="#">Jason Duval <span>↗</span></a><a href="#">Supporting Cast <span>↗</span></a><a href="#">Gangs &amp; Factions <span>↗</span></a></div>
+                </div>
+              </div>
+            </div>
+            <div class="wiki-nav-item">
+              <button class="wiki-nav-trigger" type="button" aria-expanded="false" aria-controls="mega-vehicles">Vehicles &amp; Weapons <span class="wiki-chevron" aria-hidden="true">⌄</span></button>
+              <div class="wiki-mega-menu" id="mega-vehicles">
+                <div class="wiki-mega-inner">
+                  <div class="wiki-mega-intro"><span>04 / GEAR UP</span><h2>Vehicles &amp; Weapons</h2><p>Build your loadout and find the right ride for every getaway.</p></div>
+                  <div class="wiki-mega-links"><a href="#">Cars &amp; Motorcycles <span>↗</span></a><a href="#">Aircraft &amp; Boats <span>↗</span></a><a href="#">Best Weapons Tier List <span>↗</span></a><a href="#">Customization Guide <span>↗</span></a></div>
+                </div>
+              </div>
+            </div>
+            <div class="wiki-nav-item">
+              <button class="wiki-nav-trigger" type="button" aria-expanded="false" aria-controls="mega-guides">Guides &amp; Cheats <span class="wiki-chevron" aria-hidden="true">⌄</span></button>
+              <div class="wiki-mega-menu" id="mega-guides">
+                <div class="wiki-mega-inner">
+                  <div class="wiki-mega-intro"><span>05 / PLAY SMARTER</span><h2>Guides &amp; Cheats</h2><p>Helpful tips, useful secrets, and everything to know before you start.</p></div>
+                  <div class="wiki-mega-links"><a href="#">Cheat Codes (PS5 / Xbox / PC) <span>↗</span></a><a href="#">How to Make Money Fast <span>↗</span></a><a href="#">Beginner Tips <span>↗</span></a><a href="#">Trophies &amp; Achievements <span>↗</span></a></div>
+                </div>
+              </div>
+            </div>
+            <div class="wiki-nav-item">
+              <button class="wiki-nav-trigger" type="button" aria-expanded="false" aria-controls="mega-news">News &amp; Trailers <span class="wiki-chevron" aria-hidden="true">⌄</span></button>
+              <div class="wiki-mega-menu" id="mega-news">
+                <div class="wiki-mega-inner">
+                  <div class="wiki-mega-intro"><span>06 / KEEP UP</span><h2>News &amp; Trailers</h2><p>Catch up on the latest updates, announcements, and trailer details.</p></div>
+                  <div class="wiki-mega-links"><a href="#">Latest Updates <span>↗</span></a><a href="#">Release Info <span>↗</span></a><a href="#">Trailer Breakdowns <span>↗</span></a></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="wiki-search-button" type="button" aria-label="Search GTA VI guide">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          </button>
+        </div>
+      </nav>
+      <div class="wiki-mobile-drawer" id="wiki-mobile-drawer" hidden>
+        <div class="wiki-drawer-heading"><span>GTA VI GUIDE</span><span>EXPLORE LEONIDA</span></div>
+        <details><summary>Walkthrough <span>+</span></summary><a href="#">Main Story Missions</a><a href="#">Side Missions &amp; Strangers</a><a href="#">100% Completion Checklist</a><a href="#">Endings Guide</a></details>
+        <details><summary>Interactive Map <span>+</span></summary><a href="map.html">Leonida Full Map</a><a href="map.html">Vice City</a><a href="map.html">Safehouses</a><a href="map.html">Collectibles &amp; Hidden Packages</a><a href="map.html">Weapons &amp; Gear</a></details>
+        <details><summary>Characters <span>+</span></summary><a href="#">Lucia Caminos</a><a href="#">Jason Duval</a><a href="#">Supporting Cast</a><a href="#">Gangs &amp; Factions</a></details>
+        <details><summary>Vehicles &amp; Weapons <span>+</span></summary><a href="#">Cars &amp; Motorcycles</a><a href="#">Aircraft &amp; Boats</a><a href="#">Best Weapons Tier List</a><a href="#">Customization Guide</a></details>
+        <details><summary>Guides &amp; Cheats <span>+</span></summary><a href="#">Cheat Codes (PS5 / Xbox / PC)</a><a href="#">How to Make Money Fast</a><a href="#">Beginner Tips</a><a href="#">Trophies &amp; Achievements</a></details>
+        <details><summary>News &amp; Trailers <span>+</span></summary><a href="#">Latest Updates</a><a href="#">Release Info</a><a href="#">Trailer Breakdowns</a></details>
+      </div>
+    </section>
+
+    <main>
+      <section class="hero-section page-width" aria-labelledby="hero-title">
+        <div class="section-kicker"><span class="kicker-line"></span> THE BIG STORY <span class="kicker-date">·  TODAY'S EDITION</span></div>
+        <a class="hero-card" href="#latest">
+          <img
+            class="hero-image"
+            src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=2000&q=85"
+            alt="An esports arena lit up with screens and stage lights"
+          />
+          <div class="hero-shade"></div>
+          <div class="hero-content">
+            <div class="tag-row"><span class="tag tag-lime">COVER STORY</span><span class="tag tag-glass">INDUSTRY</span></div>
+            <h1 id="hero-title">The next generation of gaming is already here</h1>
+            <p>From bold new worlds to the tech powering them, a new era is taking shape. Here’s what you need to know.</p>
+            <div class="hero-byline"><span class="avatar avatar-editor">G</span><span>By GamingVault Editorial</span><span class="byline-separator">·</span><span>8 min read</span></div>
+          </div>
+          <span class="hero-arrow" aria-hidden="true">↗</span>
+        </a>
+        <div class="hero-caption"><span>01 — 04</span><span>FEATURED THIS WEEK</span><span class="caption-rule"></span><span>Scroll to explore ↓</span></div>
+      </section>
+
+      <section class="ticker" aria-label="Trending topics">
+        <div class="ticker-inner page-width">
+          <span class="ticker-label"><span class="live-dot"></span> TRENDING</span>
+          <a href="#latest">Summer Game Fest <span>↗</span></a>
+          <a href="#latest">Nintendo Switch 2 <span>↗</span></a>
+          <a href="#latest">The Witcher IV <span>↗</span></a>
+          <a href="#latest">GTA VI <span>↗</span></a>
+          <a class="ticker-all" href="#latest">All topics <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="gta-hub page-width" id="gta6" aria-labelledby="gta-hub-title">
+        <div class="gta-hub-heading">
+          <div><div class="section-kicker"><span class="kicker-line"></span> THE GAMINGVAULT GAME GUIDE</div><h2 id="gta-hub-title">Grand Theft Auto <span>VI</span></h2></div>
+          <span class="gta-hub-label"><span class="live-dot"></span> WIKI &amp; GUIDE HUB</span>
+        </div>
+        <div class="gta-hub-layout">
+          <a class="gta-hub-feature" href="#">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1400&q=85" alt="Neon lights over a city at night" loading="lazy" />
+            <span class="gta-hub-feature-shade"></span>
+            <span class="gta-feature-copy"><span class="gta-feature-kicker">WELCOME TO LEONIDA <span>↗</span></span><strong id="gta-hub-feature-title">Your guide to the streets, stories, and secrets of GTA VI.</strong><span>Walkthroughs, character profiles, maps, and more — all in one place.</span></span>
+            <span class="gta-feature-mark" aria-hidden="true">VI</span>
+          </a>
+          <div class="gta-hub-side">
+            <a class="gta-hub-link" href="map.html"><span class="gta-link-index">01</span><span><span class="gta-link-eyebrow">EXPLORE EVERY CORNER</span><strong>Leonida interactive map</strong><small>Discover districts, points of interest &amp; more</small></span><span class="gta-link-arrow">↗</span></a>
+            <a class="gta-hub-link" href="#"><span class="gta-link-index">02</span><span><span class="gta-link-eyebrow">MEET THE DUO</span><strong>Lucia &amp; Jason character guides</strong><small>Profiles, story details &amp; supporting cast</small></span><span class="gta-link-arrow">↗</span></a>
+            <a class="gta-hub-link" href="#"><span class="gta-link-index">03</span><span><span class="gta-link-eyebrow">CATCH UP ON THE LATEST</span><strong>News, trailers &amp; breakdowns</strong><small>Updates and details worth knowing</small></span><span class="gta-link-arrow">↗</span></a>
+          </div>
+        </div>
+        <div class="gta-hub-extras">
+          <a class="gta-hub-extra" href="#">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=80" alt="" loading="lazy" />
+            <span class="gta-extra-copy"><span class="gta-extra-kicker">LATEST NEWS</span><strong>GTA VI news &amp; updates</strong><small>Announcements, release info, and coverage</small></span>
+          </a>
+          <a class="gta-hub-extra" href="#">
+            <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=700&q=80" alt="" loading="lazy" />
+            <span class="gta-extra-copy"><span class="gta-extra-kicker">TRAILER ROOM</span><strong>Trailer breakdowns</strong><small>Revisit the clips and spot the details</small></span>
+          </a>
+          <a class="gta-hub-extra gta-gallery-extra" href="#">
+            <span class="gta-gallery-images" aria-hidden="true"><img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=240&q=70" alt="" loading="lazy" /><img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=240&q=70" alt="" loading="lazy" /><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=240&q=70" alt="" loading="lazy" /></span>
+            <span class="gta-extra-copy"><span class="gta-extra-kicker">VISUAL ARCHIVE</span><strong>Screenshots &amp; artwork</strong><small>Gallery slots ready for official or licensed visuals</small></span>
+          </a>
+        </div>
+        <div class="gta-hub-facts">
+          <span class="gta-facts-heading"><span class="gta-extra-kicker">THE QUICK FILE</span><strong>At a glance</strong></span>
+          <span class="gta-fact"><small>SETTING</small><strong>Leonida</strong></span>
+          <span class="gta-fact"><small>FEATURED CHARACTERS</small><strong>Lucia Caminos · Jason Duval</strong></span>
+          <span class="gta-fact"><small>GUIDE STATUS</small><strong>Fan-made · In progress</strong></span>
+        </div>
+        <div class="gta-hub-footer"><span>AN UNOFFICIAL FAN GUIDE BY GAMINGVAULT</span><a href="gta6.html">Explore all GTA VI guides <span>→</span></a></div>
+      </section>
+
+      <section class="interactive-map page-width" id="interactive-map" aria-labelledby="interactive-map-title">
+        <div class="map-section-heading">
+          <div>
+            <div class="section-kicker"><span class="kicker-line"></span> LEONIDA FIELD MAP</div>
+            <h2 id="interactive-map-title">Southern wetlands <span>&amp; beyond</span></h2>
+          </div>
+          <div class="map-heading-actions"><span class="map-demo-badge"><span></span> ILLUSTRATIVE FAN MAP</span><a class="map-fullscreen-link" href="map.html">Open full map <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="map-workspace">
+          <aside class="map-sidebar" aria-label="Map marker filters">
+            <div class="map-sidebar-heading"><span>MAP MARKERS</span><span>DEMO SET</span></div>
+            <div class="map-all-row">
+              <span><strong>All markers</strong><small><span id="map-marker-total">08</span> sample points</small></span>
+              <button class="map-toggle-all" type="button" aria-label="Show all map markers">SHOW</button>
+            </div>
+            <label class="map-search-label" for="map-search">MARKER SEARCH</label>
+            <div class="map-search-box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+              <input id="map-search" type="search" placeholder="Search Skunk Ape, Effigy, Kirk…" autocomplete="off" />
+              <button class="map-search-clear" type="button" aria-label="Clear marker search" hidden>×</button>
+            </div>
+            <div class="map-search-results" id="map-search-results" aria-live="polite" hidden></div>
+            <div class="map-group-list">
+              <div class="map-category-row" data-map-group="skunkape">
+                <span class="map-category-icon icon-mystery">?</span><span class="map-category-copy"><strong>Skunk Ape / Bigfoot</strong><small>Southern wetlands</small></span><span class="map-category-count">01</span><button class="map-group-toggle" type="button" data-map-group="skunkape">SHOW</button>
+              </div>
+              <div class="map-category-row" data-map-group="kirk">
+                <span class="map-category-icon icon-kirk">K</span><span class="map-category-copy"><strong>Kirk's quest</strong><small>Mission markers</small></span><span class="map-category-count">02</span><button class="map-group-toggle" type="button" data-map-group="kirk">SHOW</button>
+              </div>
+              <div class="map-category-row" data-map-group="effigy">
+                <span class="map-category-icon icon-effigy">✳</span><span class="map-category-copy"><strong>Tree effigies</strong><small>Search locations</small></span><span class="map-category-count">03</span><button class="map-group-toggle" type="button" data-map-group="effigy">SHOW</button>
+              </div>
+              <div class="map-category-row" data-map-group="locations">
+                <span class="map-category-icon icon-location">⌖</span><span class="map-category-copy"><strong>Points of interest</strong><small>Sample locations</small></span><span class="map-category-count">02</span><button class="map-group-toggle" type="button" data-map-group="locations">SHOW</button>
+              </div>
+            </div>
+            <div class="map-sidebar-note">Search a marker group, then choose SHOW to add those icons to the map.</div>
+          </aside>
+          <div class="map-main">
+            <div class="map-main-toolbar">
+              <span><span class="map-live-dot"></span> COTTONMOUTH LAKE / PELICAN VALLEY</span>
+              <span class="map-coordinate-note">APPROXIMATE · NOT TO SCALE</span>
+            </div>
+            <div class="map-viewport" aria-label="Illustrative map of southern Leonida">
+              <div class="map-canvas">
+                <svg class="map-art" viewBox="0 0 1000 680" role="img" aria-labelledby="map-art-title map-art-desc" preserveAspectRatio="xMidYMid slice">
+                  <title id="map-art-title">Illustrative southern Leonida map</title>
+                  <desc id="map-art-desc">A custom schematic island map showing Vice City, Cottonmouth Lake, Pelican Valley, and surrounding wetlands. It is not an official game map.</desc>
+                  <defs>
+                    <pattern id="map-grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#71806b" stroke-width="1" opacity=".42" /></pattern>
+                    <pattern id="wetland-lines" width="26" height="18" patternUnits="userSpaceOnUse"><path d="M0 8Q7 2 13 8T26 8M0 17Q7 11 13 17T26 17" fill="none" stroke="#517c70" stroke-width="1.2" opacity=".55" /></pattern>
+                  </defs>
+                  <rect width="1000" height="680" fill="#10272d" />
+                  <path d="M82-20H882L940 68 910 142 952 214 904 286 930 370 878 438 904 500 840 570 820 700H115L92 630 135 565 88 498 126 431 84 350 124 274 82 195 125 120Z" fill="#293129" stroke="#587064" stroke-width="4" />
+                  <path d="M150 0H900V345L812 354 760 323 702 346 630 316 570 349 502 315 441 350 382 327 320 361 255 325 185 356 120 330Z" fill="url(#map-grid)" opacity=".55" />
+                  <path d="M220 392Q285 358 340 384T452 377Q502 365 539 406L514 444Q475 421 432 442T349 428Q292 417 242 450Z" fill="#18444a" stroke="#5d8478" stroke-width="3" />
+                  <path d="M180 474Q252 435 312 467T422 470Q470 453 524 489L513 533Q466 520 420 538T321 524Q248 506 189 546Z" fill="#1b4143" stroke="#557a69" stroke-width="2" />
+                  <path d="M220 540Q288 511 339 542T453 552Q507 536 570 574L543 644H183Z" fill="url(#wetland-lines)" opacity=".9" />
+                  <path d="M155 140C278 188 342 118 456 180S656 220 788 143M144 274C255 236 317 301 413 266S592 239 840 302M165 386C250 356 309 417 399 390S581 381 822 429M226 525C327 484 382 570 482 523S630 486 768 560" fill="none" stroke="#a29165" stroke-width="7" opacity=".8" />
+                  <path d="M208 52C234 176 203 241 260 332S312 453 283 594M440 30C405 142 470 217 439 306S486 421 467 614M651 38C604 150 678 222 633 321S679 446 636 620M796 75C750 173 820 260 754 354S781 475 748 591" fill="none" stroke="#8b896c" stroke-width="4" opacity=".68" />
+                  <path d="M355 312Q406 279 449 305T515 325Q485 352 451 345T379 351Z" fill="#20555a" stroke="#82a68c" stroke-width="3" />
+                  <path d="M497 337Q532 324 555 350L546 376Q520 384 500 365Z" fill="#21585d" stroke="#8aab8f" stroke-width="2" />
+                  <path d="M346 386Q383 366 410 390T459 404M300 456Q350 427 394 456M449 468Q492 438 535 465M536 414Q593 389 641 422M584 517Q650 477 707 521" fill="none" stroke="#657968" stroke-width="2" opacity=".7" />
+                  <path d="M220 170L340 170M240 191L374 191M570 127L720 127M594 151L744 151M644 173L783 173M684 195L802 195" stroke="#596b5f" stroke-width="2" opacity=".7" />
+                  <text x="702" y="108" class="map-place-name">VICE CITY</text>
+                  <text x="238" y="250" class="map-place-name">HAMLET</text>
+                  <text x="367" y="300" class="map-water-name">COTTONMOUTH LAKE</text>
+                  <text x="283" y="476" class="map-place-name">PELICAN VALLEY</text>
+                  <text x="565" y="588" class="map-place-name map-swamp-name">SOUTHERN SWAMPLANDS</text>
+                  <text x="66" y="636" class="map-map-label">LEONIDA · FIELD SKETCH</text>
+                </svg>
+                <button class="map-pin" type="button" data-map-group="skunkape" data-map-search="skunk ape bigfoot encounter cottonmouth" data-map-title="Skunk Ape encounter" data-map-detail="Sample marker near the southern wetlands." style="left:55%;top:73%" hidden aria-label="Skunk Ape encounter marker"><span class="map-pin-shape icon-mystery">?</span><span class="map-pin-label">SKUNK APE</span></button>
+                <button class="map-pin" type="button" data-map-group="kirk" data-map-search="kirk mission quest cottonmouth" data-map-title="Kirk's quest marker 1" data-map-detail="Sample quest marker; exact game coordinates are not included." style="left:46%;top:59%" hidden aria-label="Kirk's quest marker 1"><span class="map-pin-shape icon-kirk">K</span><span class="map-pin-label">KIRK</span></button>
+                <button class="map-pin" type="button" data-map-group="kirk" data-map-search="kirk mission quest pelican valley" data-map-title="Kirk's quest marker 2" data-map-detail="Sample quest marker; exact game coordinates are not included." style="left:66%;top:68%" hidden aria-label="Kirk's quest marker 2"><span class="map-pin-shape icon-kirk">K</span><span class="map-pin-label">KIRK</span></button>
+                <button class="map-pin" type="button" data-map-group="effigy" data-map-search="tree effigy pelican valley hidden" data-map-title="Tree effigy 1" data-map-detail="Illustrative sample location." style="left:37%;top:68%" hidden aria-label="Tree effigy marker 1"><span class="map-pin-shape icon-effigy">✳</span></button>
+                <button class="map-pin" type="button" data-map-group="effigy" data-map-search="tree effigy pelican valley hidden" data-map-title="Tree effigy 2" data-map-detail="Illustrative sample location." style="left:48%;top:82%" hidden aria-label="Tree effigy marker 2"><span class="map-pin-shape icon-effigy">✳</span></button>
+                <button class="map-pin" type="button" data-map-group="effigy" data-map-search="tree effigy cottonmouth hidden" data-map-title="Tree effigy 3" data-map-detail="Illustrative sample location." style="left:72%;top:77%" hidden aria-label="Tree effigy marker 3"><span class="map-pin-shape icon-effigy">✳</span></button>
+                <button class="map-pin" type="button" data-map-group="locations" data-map-search="vice city location safehouse" data-map-title="Sample city location" data-map-detail="Placeholder point of interest." style="left:78%;top:26%" hidden aria-label="Sample city location marker"><span class="map-pin-shape icon-location">⌖</span></button>
+                <button class="map-pin" type="button" data-map-group="locations" data-map-search="hamlet location safehouse" data-map-title="Sample Hamlet location" data-map-detail="Placeholder point of interest." style="left:27%;top:39%" hidden aria-label="Sample Hamlet location marker"><span class="map-pin-shape icon-location">⌖</span></button>
+                <div class="map-focus" aria-label="Approximate Skunk Ape encounter area">
+                  <span class="map-focus-ring"></span>
+                  <span class="map-focus-tag"><strong>BIGFOOT / SKUNK APE</strong><span>Approximate encounter area</span><small>South of Cottonmouth Lake · Pelican Valley</small></span>
+                </div>
+              </div>
+              <div class="map-zoom-controls" aria-label="Map zoom controls">
+                <button type="button" data-map-zoom="in" aria-label="Zoom in">+</button>
+                <span class="map-zoom-label">108%</span>
+                <button type="button" data-map-zoom="out" aria-label="Zoom out">−</button>
+                <button type="button" data-map-zoom="reset" aria-label="Reset map zoom">↺</button>
+              </div>
+              <span class="map-compass" aria-hidden="true">N<span>↑</span></span>
+            </div>
+            <div class="map-status-bar"><span id="map-selection">Select a marker group or search by name to show sample pins.</span><span>MAP POSITIONS ARE ILLUSTRATIVE</span></div>
+          </div>
+        </div>
+        <p class="map-disclaimer">Original schematic map for layout demonstration. Marker positions are placeholders, not official in-game coordinates. The red circle marks an approximate area based on the referenced location names.</p>
+      </section>
+
+      <section class="content-section page-width" id="latest">
+        <div class="content-heading">
+          <div>
+            <div class="section-kicker"><span class="kicker-line"></span> FRESH OFF THE PRESS</div>
+            <h2>Latest <span>stories</span></h2>
+          </div>
+          <a class="text-link" href="#latest">View all stories <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="category-bar" role="group" aria-label="Filter stories by category">
+          <button class="category-button selected" type="button" data-category="all">All stories</button>
+          <button class="category-button" type="button" data-category="news">News</button>
+          <button class="category-button" type="button" data-category="reviews">Reviews</button>
+          <button class="category-button" type="button" data-category="features">Features</button>
+          <span class="story-count"><span id="story-count">06</span> STORIES</span>
+        </div>
+
+        <div class="editorial-layout">
+          <div class="story-grid" id="story-grid">
+            <article class="story-card story-card-featured" data-category="news">
+              <a class="story-image image-one" href="#story-one" aria-label="Read: A new adventure is on the horizon">
+                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1000&q=80" alt="A player exploring a colorful video game world" loading="lazy" />
+                <span class="image-label">NEWS</span><span class="image-index">01</span>
+              </a>
+              <div class="story-copy">
+                <div class="story-meta"><span>GAMES</span><span>·</span><time>2 HOURS AGO</time></div>
+                <h3><a href="#story-one">A new adventure is on the horizon — and it looks unlike anything before</a></h3>
+                <p>The team behind the year's most talked-about worlds is ready to show us what's next.</p>
+                <div class="story-footer"><span>By Jamie Park</span><span>6 min read</span></div>
+              </div>
+            </article>
+            <article class="story-card" data-category="reviews" id="reviews">
+              <a class="story-image image-two" href="#story-two" aria-label="Read: Our verdict on the latest indie hit">
+                <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=900&q=80" alt="A colorful collection of gaming controllers" loading="lazy" />
+                <span class="image-label">REVIEW</span><span class="image-index">02</span>
+              </a>
+              <div class="story-copy">
+                <div class="story-meta"><span>REVIEWS</span><span>·</span><time>4 HOURS AGO</time></div>
+                <h3><a href="#story-two">Small game, big feelings: our verdict on this year's indie surprise</a></h3>
+                <div class="story-footer"><span>By Alex Chen</span><span class="review-score">8.5 <span>/ 10</span></span></div>
+              </div>
+            </article>
+            <article class="story-card" data-category="features" id="features">
+              <a class="story-image image-three" href="#story-three" aria-label="Read: The games we can't stop thinking about">
+                <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=900&q=80" alt="Immersive neon-lit digital world" loading="lazy" />
+                <span class="image-label">FEATURE</span><span class="image-index">03</span>
+              </a>
+              <div class="story-copy">
+                <div class="story-meta"><span>OPINION</span><span>·</span><time>YESTERDAY</time></div>
+                <h3><a href="#story-three">The games we can't stop thinking about, long after the credits roll</a></h3>
+                <div class="story-footer"><span>By Morgan Lee</span><span>9 min read</span></div>
+              </div>
+            </article>
+            <article class="story-card" data-category="news">
+              <a class="story-image image-four" href="#story-four" aria-label="Read: The biggest announcements from the showcase">
+                <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=900&q=80" alt="A dramatic screen glowing in a dark room" loading="lazy" />
+                <span class="image-label">NEWS</span><span class="image-index">04</span>
+              </a>
+              <div class="story-copy">
+                <div class="story-meta"><span>INDUSTRY</span><span>·</span><time>YESTERDAY</time></div>
+                <h3><a href="#story-four">Every big announcement from this week's showcase, in one place</a></h3>
+                <div class="story-footer"><span>By GamingVault Staff</span><span>4 min read</span></div>
+              </div>
+            </article>
+            <article class="story-card" data-category="features" id="guides">
+              <a class="story-image image-five" href="#story-five" aria-label="Read: Five worlds worth getting lost in">
+                <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=80" alt="A cinematic landscape beneath a dark sky" loading="lazy" />
+                <span class="image-label">GUIDE</span><span class="image-index">05</span>
+              </a>
+              <div class="story-copy">
+                <div class="story-meta"><span>PLAY</span><span>·</span><time>2 DAYS AGO</time></div>
+                <h3><a href="#story-five">Five incredible worlds worth getting lost in this weekend</a></h3>
+                <div class="story-footer"><span>By Taylor Reed</span><span>7 min read</span></div>
+              </div>
+            </article>
+            <article class="story-card" data-category="reviews">
+              <a class="story-image image-six" href="#story-six" aria-label="Read: A fresh take on a familiar favorite">
+                <img src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?auto=format&fit=crop&w=900&q=80" alt="Vibrant retro arcade lights" loading="lazy" />
+                <span class="image-label">REVIEW</span><span class="image-index">06</span>
+              </a>
+              <div class="story-copy">
+                <div class="story-meta"><span>REVIEWS</span><span>·</span><time>2 DAYS AGO</time></div>
+                <h3><a href="#story-six">A fresh take on a familiar favorite finds its own rhythm</a></h3>
+                <div class="story-footer"><span>By Sam Rivera</span><span class="review-score">9.0 <span>/ 10</span></span></div>
+              </div>
+            </article>
+          </div>
+
+          <aside class="sidebar">
+            <div class="sidebar-heading"><span class="live-dot"></span> THE HOT LIST <span class="sidebar-heading-number">01—03</span></div>
+            <a class="hot-story" href="#story-hot-one"><span class="hot-number">01</span><span class="hot-copy"><span class="hot-category">MOST READ · 3 HRS AGO</span><strong>Everything announced at the games showcase</strong></span><span class="hot-arrow">↗</span></a>
+            <a class="hot-story" href="#story-hot-two"><span class="hot-number">02</span><span class="hot-copy"><span class="hot-category">NOW PLAYING · 5 HRS AGO</span><strong>What we're playing this week (and why)</strong></span><span class="hot-arrow">↗</span></a>
+            <a class="hot-story" href="#story-hot-three"><span class="hot-number">03</span><span class="hot-copy"><span class="hot-category">COMMUNITY · YESTERDAY</span><strong>The games that brought us all together</strong></span><span class="hot-arrow">↗</span></a>
+            <a class="hot-list-link" href="#latest">Explore all stories <span>→</span></a>
+            <div class="newsletter-card" id="newsletter">
+              <div class="newsletter-stamp">GV<span>✳</span></div>
+              <span class="newsletter-eyebrow">THE GAMINGVAULT DISPATCH</span>
+              <h3>Good games.<br />Great reads.<br /><span>In your inbox.</span></h3>
+              <p>Our favourite stories of the week, delivered every Friday. No spam, just play.</p>
+              <form class="newsletter-form">
+                <label class="sr-only" for="email-address">Your email address</label>
+                <input id="email-address" type="email" placeholder="you@example.com" required />
+                <button type="submit" aria-label="Subscribe to the newsletter">→</button>
+              </form>
+              <div class="newsletter-note">JOIN 24,000+ PLAYERS · UNSUBSCRIBE ANYTIME</div>
+              <p class="form-message" aria-live="polite"></p>
+            </div>
+          </aside>
+        </div>
+        <div class="empty-state" hidden>No stories found. Try a different search.</div>
+      </section>
+
+      <section class="bottom-feature page-width" id="videos">
+        <div class="bottom-feature-copy">
+          <div class="section-kicker"><span class="kicker-line"></span> MORE THAN JUST THE HEADLINES</div>
+          <h2>Play more.<br /><span>Stay curious.</span></h2>
+          <p>Fresh perspectives, thoughtful reviews, and stories made for people who love to play.</p>
+          <a class="subscribe-button" href="#latest">Explore the latest <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="bottom-feature-art">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=80" alt="Colorful retro arcade console" loading="lazy" />
+          <div class="art-caption"><span>PLAYER ONE, REPORTING IN</span>                    <span>GV / 2026</span></div>
+          <span class="art-mark" aria-hidden="true">GV<span>✳</span></span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner page-width">
+        <a class="wordmark footer-wordmark" href="index.html" aria-label="GamingVault home">
+          <span class="wordmark-icon" aria-hidden="true">G<span>V</span></span>
+          <span class="wordmark-name">GAMING<span>VAULT.COM</span></span>
+        </a>
+        <span class="footer-note">Made for players. Built on curiosity.</span>
+        <div class="footer-links"><a href="index.html">Home</a><a href="gta6.html">GTA 6</a><a href="maps.html">Interactive Maps</a><a href="guides.html">Guides</a></div>
+        <span class="copyright">© 2026 GAMINGVAULT.COM</span>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "safehouse-vice-city",
+    "title": "Vice City safehouse (sample)",
+    "category": "Locations & Safehouses",
+    "x": 5261,
+    "y": 4100,
+    "description": "Sample safehouse marker for testing. Replace this illustrative point with verified map data.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "safehouse-hamlet",
+    "title": "Hamlet safehouse (sample)",
+    "category": "Locations & Safehouses",
+    "x": 3620,
+    "y": 3196,
+    "description": "Sample safehouse marker for testing. Replace this illustrative point with verified map data.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "mission-welcome",
+    "title": "Main mission marker 1 (sample)",
+    "category": "Main Missions",
+    "x": 4957,
+    "y": 4298,
+    "description": "Placeholder mission marker. The title and coordinates are demo content.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "mission-south",
+    "title": "Main mission marker 2 (sample)",
+    "category": "Main Missions",
+    "x": 3968,
+    "y": 5394,
+    "description": "Placeholder mission marker. The title and coordinates are demo content.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "kirk-meetup",
+    "title": "Kirk's meetup (sample)",
+    "category": "Side Quests",
+    "x": 3361,
+    "y": 4998,
+    "description": "Sample side-quest pin near the southern wetland area. Replace with a verified location.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "kirk-followup",
+    "title": "Kirk's follow-up (sample)",
+    "category": "Side Quests",
+    "x": 4051,
+    "y": 4899,
+    "description": "Sample side-quest pin. Replace this illustrative point with verified map data.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "collectible-coast",
+    "title": "Coastal collectible (sample)",
+    "category": "Collectibles",
+    "x": 5570,
+    "y": 3759,
+    "description": "Placeholder collectible. The title and coordinates are demo content.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "collectible-marsh",
+    "title": "Marsh collectible (sample)",
+    "category": "Collectibles",
+    "x": 3156,
+    "y": 5698,
+    "description": "Placeholder collectible. The title and coordinates are demo content.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "gear-dock",
+    "title": "Dockside gear (sample)",
+    "category": "Weapons & Gear",
+    "x": 5090,
+    "y": 4701,
+    "description": "Placeholder equipment pickup. Replace this illustrative point with verified game data.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "gear-ranger",
+    "title": "Ranger station supplies (sample)",
+    "category": "Weapons & Gear",
+    "x": 4140,
+    "y": 3499,
+    "description": "Placeholder equipment pickup. Replace this illustrative point with verified game data.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "vehicle-garage",
+    "title": "Vice City garage (sample)",
+    "category": "Vehicles",
+    "x": 5227,
+    "y": 4478,
+    "description": "Placeholder vehicle location. Replace this illustrative point with verified map data.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "vehicle-dock",
+    "title": "Hamlet boat dock (sample)",
+    "category": "Vehicles",
+    "x": 3537,
+    "y": 3499,
+    "description": "Placeholder vehicle location. Replace this illustrative point with verified map data.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "shop-vice-city",
+    "title": "Vice City service shop (sample)",
+    "category": "Shops & Services",
+    "x": 5173,
+    "y": 3958,
+    "description": "Placeholder shop location. Replace this illustrative point with verified map data.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "shop-hamlet",
+    "title": "Hamlet market (sample)",
+    "category": "Shops & Services",
+    "x": 3620,
+    "y": 3196,
+    "description": "Placeholder shop location. Replace this illustrative point with verified map data.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "skunk-ape",
+    "title": "Skunk Ape encounter area (approximate)",
+    "category": "Easter Eggs",
+    "x": 3836,
+    "y": 5500,
+    "description": "Approximate community-reported area south of Cottonmouth Lake near Pelican Valley. This map point is illustrative, not verified.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "effigy-pelican",
+    "title": "Pelican Valley tree effigy (sample)",
+    "category": "Easter Eggs",
+    "x": 4527,
+    "y": 3301,
+    "description": "Sample tree-effigy marker for testing. Replace this illustrative point with verified game data.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  },
+  {
+    "id": "effigy-cottonmouth",
+    "title": "Cottonmouth Lake tree effigy (sample)",
+    "category": "Easter Eggs",
+    "x": 3968,
+    "y": 4596,
+    "description": "Sample tree-effigy marker for testing. Replace this illustrative point with verified game data.",
+    "image": "leonida-map.svg",
+    "videoUrl": ""
+  }
+]

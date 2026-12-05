@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111114" />
+    <meta name="description" content="Explore the GamingVault illustrative GTA VI map, filter sample locations, and track your progress." />
+    <title>Leonida Interactive Map — GamingVault.uk</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="map.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" defer></script>
+    <script src="map.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body class="bg-[#111114] text-white">
+    <div class="map-shell" id="map-shell">
+      <header class="map-topbar flex items-center justify-between">
+        <div class="topbar-leading flex items-center">
+          <button class="sidebar-toggle vault-drawer-toggle" id="vault-drawer-toggle" type="button" aria-controls="vault-drawer" aria-expanded="false" aria-label="Open GamingVault menu">☰</button>
+          <a class="map-brand flex items-center" href="index.html" aria-label="GamingVault home">
+            <span class="brand-mark">G<span>V</span></span>
+            <span class="brand-type">GAMING<span>VAULT.COM</span></span>
+          </a>
+        </div>
+        <nav class="map-main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="news.html">News</a>
+          <a href="gta6.html">GTA 6</a>
+          <a href="gta-online.html">GTA Online</a>
+          <a class="active" href="maps.html">Interactive Maps</a>
+          <a href="guides.html">Guides</a>
+          <a href="red-dead.html">Red Dead</a>
+          <div class="map-nav-more">
+            <button type="button" aria-expanded="false">More Games ▾</button>
+            <div class="map-nav-more-menu"><a href="maps.html">Upcoming Titles</a><a href="maps.html">Call of Duty</a><a href="maps.html">Starfield</a><a href="maps.html">F1</a></div>
+          </div>
+        </nav>
+        <div class="topbar-actions flex items-center">
+          <button class="map-search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="vault-search-overlay">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          </button>
+          <button class="vault-user-button" type="button" aria-label="Open vault account">GV</button>
+        </div>
+      </header>
+      <div class="map-search-overlay" id="vault-search-overlay" hidden>
+        <input type="search" placeholder="Search GamingVault..." aria-label="Search GamingVault" />
+        <button type="button" id="map-search-close" aria-label="Close search">×</button>
+      </div>
+      <aside class="vault-drawer" id="vault-drawer" aria-label="GamingVault navigation" aria-hidden="true">
+        <div class="vault-drawer-head"><strong>GamingVault</strong><button type="button" id="vault-drawer-close" aria-label="Close menu">×</button></div>
+        <nav>
+          <a href="index.html">Home</a><a href="news.html">News</a><a href="gta6.html">GTA 6</a><a href="gta-online.html">GTA Online</a>
+          <a class="active" href="maps.html">Interactive Maps</a><a href="guides.html">Guides</a><a href="red-dead.html">Red Dead</a>
+          <span>MORE GAMES</span><a href="maps.html">Upcoming Titles</a><a href="maps.html">Call of Duty</a><a href="maps.html">Starfield</a><a href="maps.html">F1</a>
+        </nav>
+      </aside>
+      <div class="vault-drawer-backdrop" id="vault-drawer-backdrop" hidden></div>
+
+      <div class="map-body" id="map-body">
+        <aside class="map-sidebar" id="map-sidebar" aria-label="Map search, filters, and progress">
+          <div class="sidebar-head flex items-center justify-between">
+            <button class="sidebar-close" id="sidebar-close" type="button" aria-label="Close map filters">&lt;</button>
+            <div class="sidebar-game-heading">
+              <span class="sidebar-official-mark">VI</span>
+              <h1 id="sidebar-panel-title">OFFICIAL GRAND THEFT AUTO VI<br><strong>INTERACTIVE MAP</strong></h1>
+            </div>
+          </div>
+
+          <nav class="sidebar-tabs sidebar-action-row" role="tablist" aria-label="Map tools">
+            <button class="sidebar-tab" id="tab-notes" type="button" role="tab" aria-selected="false" aria-controls="notes-panel" data-panel="notes-panel">
+              <span class="action-icon action-icon-notes" aria-hidden="true"></span><span>My Notes</span>
+            </button>
+            <button class="sidebar-tab" id="tab-markers" type="button" role="tab" aria-selected="false" aria-controls="custom-markers-panel" data-panel="custom-markers-panel">
+              <span class="action-icon action-icon-markers" aria-hidden="true"></span><span>My Markers</span>
+            </button>
+            <button class="sidebar-tab" id="tab-checklists" type="button" role="tab" aria-selected="false" aria-controls="groups-panel" data-panel="groups-panel">
+              <span class="action-icon action-icon-checklists" aria-hidden="true"></span><span>My Checklists</span>
+            </button>
+          </nav>
+
+          <section class="sidebar-panel" id="map-content-panel" role="tabpanel" aria-labelledby="tab-content">
+            <section class="progress-panel all-markers-tracker" aria-labelledby="progress-heading">
+              <div class="tracker-heading">
+                <span id="progress-heading">All Markers</span>
+                <div class="tracker-links"><button id="show-all" type="button">SHOW</button><span>/</span><button id="hide-all" type="button">HIDE</button></div>
+              </div>
+              <div class="tracker-counts">
+                <span class="tracker-count complete-count"><i aria-hidden="true"></i><b>COMPLETE</b><strong id="found-count">0</strong></span>
+                <span class="tracker-count incomplete-count"><i aria-hidden="true"></i><b>INCOMPLETE</b><strong id="incomplete-count">0</strong></span>
+              </div>
+              <span class="sr-only" id="progress-percent">0% COMPLETE</span>
+              <span class="sr-only" id="total-count">0</span>
+            </section>
+            <p class="source-note" id="data-source-note" hidden></p>
+
+            <label class="marker-search-label" for="marker-search">Marker Search</label>
+            <div class="marker-search-box">
+              <input id="marker-search" type="search" placeholder="Marker Search" autocomplete="off" />
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+              <button id="clear-search" type="button" aria-label="Clear search" hidden>×</button>
+            </div>
+
+            <div class="category-list" id="category-list" aria-label="Map categories">
+              <p class="category-loading">Loading map markers…</p>
+            </div>
+            <span class="sr-only" id="visible-count">0 SHOWN</span>
+          </section>
+
+          <section class="sidebar-panel" id="notes-panel" role="tabpanel" aria-labelledby="tab-notes" hidden>
+            <p class="panel-intro">Save private notes on the map. Add a note, then click the map to place it.</p>
+            <div class="panel-actions"><button class="panel-primary" id="add-note-button" type="button">＋ Add note</button><button class="panel-secondary" id="toggle-notes-button" type="button">Hide notes</button></div>
+            <div class="panel-list" id="notes-list" aria-label="Saved notes"></div>
+          </section>
+
+          <section class="sidebar-panel" id="custom-markers-panel" role="tabpanel" aria-labelledby="tab-custom" hidden>
+            <p class="panel-intro">Create your own map pins. Enter details, then click the map to place the marker.</p>
+            <form class="panel-form" id="custom-marker-form">
+              <label for="custom-marker-title">Marker name</label>
+              <input id="custom-marker-title" name="title" maxlength="70" required placeholder="e.g. Hidden lookout" />
+              <label for="custom-marker-category">Category</label>
+              <select id="custom-marker-category" name="category"></select>
+              <label for="custom-marker-description">Description</label>
+              <textarea id="custom-marker-description" name="description" rows="3" maxlength="240" placeholder="Add a short note…"></textarea>
+              <button class="panel-primary" id="custom-marker-submit" type="submit">Choose map location</button>
+            </form>
+            <p class="panel-status" id="custom-marker-status" aria-live="polite"></p>
+            <div class="panel-list" id="custom-marker-list" aria-label="Your custom markers"></div>
+          </section>
+
+          <section class="sidebar-panel" id="groups-panel" role="tabpanel" aria-labelledby="tab-groups" hidden>
+            <p class="panel-intro">Group map pins into personal checklists and show one group at a time.</p>
+            <form class="panel-form" id="group-form">
+              <label for="group-name">Group name</label>
+              <input id="group-name" name="name" maxlength="50" required placeholder="e.g. Weekend route" />
+              <span class="panel-field-label">Choose pins</span>
+              <div class="group-marker-options" id="group-marker-options"></div>
+              <button class="panel-primary" type="submit">Create group</button>
+            </form>
+            <p class="panel-status" id="group-status" aria-live="polite"></p>
+            <div class="panel-list" id="groups-list" aria-label="Your marker groups"></div>
+          </section>
+
+          <div class="quick-filters">
+            <button id="quick-filters-toggle" type="button" aria-expanded="false" aria-controls="quick-filters-body">
+              <span>QUICK FILTERS</span><span aria-hidden="true">v</span>
+            </button>
+            <div id="quick-filters-body" class="quick-filters-body" hidden>
+              <button type="button" data-quick-filter="incomplete">Incomplete</button>
+              <button type="button" data-quick-filter="complete">Complete</button>
+              <button type="button" data-quick-filter="clear">Clear Filter</button>
+            </div>
+          </div>
+          <div class="region-label-control">
+            <div>
+              <strong>Map Labels</strong>
+              <span>Names &amp; landmarks</span>
+            </div>
+            <button id="region-label-toggle" class="region-label-switch" type="button" role="switch" aria-checked="true" aria-label="Toggle region labels">
+              <span></span>
+            </button>
+          </div>
+          <div class="region-tag-actions">
+            <button id="place-region-tag" type="button" aria-pressed="false">＋ Place Region Tag</button>
+            <button id="export-region-tags" type="button">Export JSON</button>
+          </div>
+          <button class="create-filter-button add-pin-mode-button" id="add-pin-mode" type="button" aria-pressed="false">＋ Add Pin Mode</button>
+          <button class="create-filter-button" id="create-filter-button" type="button">＋ Create Filter</button>
+
+          <div class="sidebar-message" id="sidebar-message" role="status" aria-live="polite"></div>
+        </aside>
+
+        <aside class="map-progress-drawer" aria-label="Progress tracker">
+          <button class="progress-drawer-toggle" type="button" aria-label="Toggle progress tracker">‹</button>
+          <div class="progress-drawer-title">
+            <span>PROGRESS TRACKER</span>
+            <button type="button" aria-label="Close progress tracker">×</button>
+          </div>
+          <div class="progress-drawer-auth">
+            <button type="button">Login</button>
+            <button type="button">Register</button>
+          </div>
+          <div class="progress-drawer-feature">
+            <strong>FEATURES</strong>
+            <ul>
+              <li>Mark locations as found</li>
+              <li>Track collectibles</li>
+              <li>Add custom locations</li>
+              <li>Share progress</li>
+            </ul>
+          </div>
+        </aside>
+
+        <main class="map-main">
+          <div class="map-utility-bar flex items-center justify-between">
+            <span><i></i> ILLUSTRATIVE LEONIDA MAP</span>
+            <span class="map-coordinates-note">CUSTOM COORDINATES · NOT TO SCALE</span>
+          </div>
+          <div class="map-canvas-wrap">
+            <div id="leaflet-map" role="application" aria-label="Interactive illustrative map of Leonida"></div>
+            <div class="map-tool-status" id="map-tool-status" role="status" aria-live="polite" hidden></div>
+            <div class="map-canvas-overlay flex items-center justify-between">
+              <span class="map-zone-label">COTTONMOUTH LAKE <b>·</b> PELICAN VALLEY</span>
+              <span class="map-zoom-tip">Scroll to zoom</span>
+            </div>
+            <div class="leaflet-loading" id="map-loading">Loading map…</div>
+            <div class="map-error" id="map-error" role="alert" hidden></div>
+            <div class="map-toast" id="map-toast" role="status" aria-live="polite"></div>
+          </div>
+          <footer class="map-footer flex items-center justify-between">
+            <span id="map-footer-status">Sample markers and positions are illustrative placeholders.</span>
+            <span>HOLD <kbd>SHIFT</kbd> + CLICK TO PICK COORDINATES</span>
+          </footer>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
