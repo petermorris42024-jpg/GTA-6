@@ -1,7 +1,7 @@
-let MAP_WIDTH = 7770;
-let MAP_HEIGHT = 7680;
-const MASTER_WIDTH = 777;
-const MASTER_HEIGHT = 768;
+let MAP_WIDTH = 5313;
+let MAP_HEIGHT = 7397;
+const MASTER_WIDTH = 5313;
+const MASTER_HEIGHT = 7397;
 function toTileWorld(x, y) {
   return {
     x: Math.round((x / 988) * MAP_WIDTH),
@@ -69,6 +69,7 @@ let addPinMode = false;
 let regionLabelsEnabled = true;
 let regionLabelsLayer = null;
 let placeRegionTagMode = false;
+let masterFallbackLayer = null;
 let activeTileLayer = null;
 const CUSTOM_REGION_LABELS_KEY = "gamingvault-region-tags";
 
@@ -907,7 +908,31 @@ function addBaseLayers(map) {
   };
   activeTileLayer.once("load", () => { mapLoading.hidden = true; });
   activeTileLayer.once("tileload", () => { mapLoading.hidden = true; });
+  activeTileLayer.addTo(map);
 
+  masterFallbackLayer = L.imageOverlay("leonida-hd.png", L.latLngBounds([0, 0], [7680, 7770]), {
+    alt: "Leonida full map",
+    interactive: false,
+  });
+}
+
+function syncMapBaseLayer() {
+  if (!activeMap) return;
+  if (activeMap.getZoom() < 0) {
+    if (activeTileLayer && activeMap.hasLayer(activeTileLayer)) {
+      try { activeMap.removeLayer(activeTileLayer); } catch {}
+    }
+    if (masterFallbackLayer && !activeMap.hasLayer(masterFallbackLayer)) {
+      try { masterFallbackLayer.addTo(activeMap); } catch {}
+    }
+  } else {
+    if (masterFallbackLayer && activeMap.hasLayer(masterFallbackLayer)) {
+      try { activeMap.removeLayer(masterFallbackLayer); } catch {}
+    }
+    if (activeTileLayer && !activeMap.hasLayer(activeTileLayer)) {
+      try { activeTileLayer.addTo(activeMap); } catch {}
+    }
+  }
 }
 
 function updateRegionLabelScale() {
@@ -1099,9 +1124,11 @@ async function initializeMap() {
   const regionToggle = document.querySelector("#region-label-toggle");
   if (regionToggle) regionToggle.setAttribute("aria-checked", String(regionLabelsEnabled));
   activeMap.on("zoomend", updateRegionLabelScale);
+  activeMap.on("zoomend", syncMapBaseLayer);
   window.requestAnimationFrame(updateRegionLabelScale);
 
   activeMap.fitBounds(MAP_BOUNDS, { padding: [20, 20], animate: false });
+  syncMapBaseLayer();
 
   activeMap.on("click", (event) => {
     if (placeRegionTagMode) {

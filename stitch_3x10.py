@@ -118,54 +118,6 @@ def feather_mask(width: int, height: int, left: int, right: int, top: int, botto
 
 
 def main() -> None:
-    full_map_source = Path(
-        r"C:\Users\peter\AppData\Roaming\Code\agentSessionData\62203dd9-8053-4b69-830c-7bcee4806776"
-        r"\attachments\75f0604d-87f0-4138-bbc9-7a994454c425\Pasted Image.png"
-    )
-    if full_map_source.exists():
-        source = cv2.imread(str(full_map_source), cv2.IMREAD_UNCHANGED)
-        if source is not None:
-            if source.shape[2] == 4:
-                source = cv2.cvtColor(source, cv2.COLOR_BGRA2BGR)
-            cv2.imwrite(str(MASTER), source)
-
-            if TILES.exists():
-                shutil.rmtree(TILES)
-            TILES.mkdir(parents=True)
-            Image.new("RGB", (256, 256), OCEAN_RGB).save(TILES / "ocean.png", optimize=True)
-
-            source_rgb = cv2.cvtColor(source, cv2.COLOR_BGR2RGB)
-            source_width, source_height = source.shape[1], source.shape[0]
-            for zoom in range(7):
-                canvas_size = 256 * (2 ** zoom)
-                scale = 10 * (2 ** (zoom - 6))
-                target_width = max(1, round(source_width * scale))
-                target_height = max(1, round(source_height * scale))
-                fitted = cv2.resize(
-                    source_rgb,
-                    (target_width, target_height),
-                    interpolation=cv2.INTER_LANCZOS4 if zoom >= 2 else cv2.INTER_AREA,
-                )
-                canvas = np.full((canvas_size, canvas_size, 3), OCEAN_RGB, dtype=np.uint8)
-                x_offset = 0
-                y_offset = 0
-                canvas[y_offset:y_offset + target_height, x_offset:x_offset + target_width] = fitted
-
-                zoom_dir = TILES / str(zoom)
-                zoom_dir.mkdir(parents=True)
-                columns = canvas_size // 256
-                for y in range(columns):
-                    y_dir = zoom_dir / str(y)
-                    y_dir.mkdir(parents=True)
-                    for x in range(columns):
-                        tile = canvas[y * 256:(y + 1) * 256, x * 256:(x + 1) * 256]
-                        Image.fromarray(tile, "RGB").save(y_dir / f"{x}.png", optimize=True)
-
-            print(f"Master: {MASTER} ({source_width}x{source_height})")
-            print("Using full-map attachment: no grid seams")
-            print(f"Tiles: {TILES}")
-            return
-
     if not GRID.exists():
         raise FileNotFoundError(GRID)
 
